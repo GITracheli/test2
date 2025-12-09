@@ -1,1 +1,2 @@
-tthis is a text file
+tthis is a text file.
+another line
